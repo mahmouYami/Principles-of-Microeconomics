@@ -526,6 +526,10 @@
     exp: "لأن منحنى إمكانيات الإنتاج يكون مقعراً نحو نقطة الأصل بسبب قاعدة تزايد التكلفة البديلة وليس محدباً."
   }];
 
+        const essayQuestions = [
+    // حط هنا الأسئلة المقالية بتاعتك
+];
+
         const comprehensiveQuestions = [   {
         q: "يتحقق الطلب الفعال على سلعة ما بمجرد توافر رغبة المستهلك في اقتنائها.",
         c: ["صح", "خطأ"],
@@ -878,9 +882,9 @@
             else if (type === 'lastYear') { activeQuiz = lastYearQuestions; document.getElementById('quiz-title').innerText = "العام الماضي"; }
 
             else if (type === 'general') { activeQuiz = generalQuestions; document.getElementById('quiz-title').innerText = "بنك الكويز"; }
+             else if (type === 'essay') { activeQuiz = essayQuestions; document.getElementById('quiz-title').innerText = "أسئلة المقالي"; }
 
-            
-
+  
             currentIndex = 0; correctAnswers = 0; wrongAnswers = 0;
 
             switchView('view-quiz');
